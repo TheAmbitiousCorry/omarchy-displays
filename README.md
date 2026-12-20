@@ -1,3 +1,5 @@
+> Unmaintained. Dropped in favor of https://github.com/crmne/omarchy-hyprmoncfg.git
+
 # omarchy-displays
 
 A display-settings panel for [Omarchy](https://omarchy.org). It draws your
